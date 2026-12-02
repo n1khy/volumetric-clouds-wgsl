@@ -38,6 +38,6 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/nff747/volumetric-clouds-wgsl.git"
+    "url": "git+https://github.com/n1khy/volumetric-clouds-wgsl.git"
   }
 }
